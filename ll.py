@@ -17,5 +17,7 @@ head = Node(10)
 head.next = Node(20)
 head.next.next = Node(30)
 
+print("Hello git")
+
 mid=Mid_value(head)
 print(mid.data)
